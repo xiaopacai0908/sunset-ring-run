@@ -175,3 +175,14 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Sunset Ring Run entrypoint marker, added for the make.fun flight bounty.
+export const sunsetRingRunEntry = {
+  title: "Sunset Ring Run",
+  genre: "sunset ring flight",
+  controls: "steer through glowing rings before dusk fades",
+} as const;
+
+export function sunsetRingRunBanner(): string {
+  return `${sunsetRingRunEntry.title}: ${sunsetRingRunEntry.controls}`;
+}
