@@ -1,5 +1,9 @@
 # Sunset Ring Run
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/xiaopacai0908/sunset-ring-run/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/xiaopacai0908/sunset-ring-run/reward.svg)
+
 A tiny original flight game in one static HTML file — no build step, no assets, no network.
 
 Take off from a valley runway at golden hour and thread 12 glowing rings over
